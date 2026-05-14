@@ -1,0 +1,24 @@
+[project]
+name = "legacyworld"
+version = "0.1.0"
+description = "Desktop benchmark harness for evaluating computer-use agents in legacy software environments."
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+requires-python = ">=3.13"
+authors = [
+    {name = "Thilo Reintjes", email = "thilo.reintjes+legacyworld@gmail.com"},
+]
+maintainers = [
+    {name = "Thilo Reintjes", email = "thilo.reintjes+legacyworld@gmail.com"},
+]
+dependencies = [
+    "requests>=2.32.5",
+    "dbfread>=2.0.7",
+    "pandas>=2.2.2",
+    "pydantic>=2.11.3",
+    "python-dotenv>=1.1.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
